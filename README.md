@@ -6,4 +6,4 @@
 
 One line entry for [make.fun bounty](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460).
 
-Run: `python3 main.py`
+Run: `python3 main.py` — writes the entry line to `/output/entry.txt`.
