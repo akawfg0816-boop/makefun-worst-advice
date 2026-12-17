@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I followed fake it till you make it and bought gear before clients, then spent months paying for tools nobody hired me to use."
+ENTRY = "I followed 'fake it till you make it,' bought gear before clients, then spent months paying for tools nobody hired me to use."
 
 def main():
     os.makedirs("/output", exist_ok=True)
